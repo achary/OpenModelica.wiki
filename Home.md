@@ -33,4 +33,6 @@ Here are the groupped list of the ideas/proposals to address by refactoring UI s
 # Questionable functionality
 
 * "Save As" impossible on read-only files. Why?
-
+* This action 
+![image](https://user-images.githubusercontent.com/1964880/214630828-d9efcbff-b003-4295-9e37-d12863e058c0.png)
+ is not that helful in getting in/out when working with hierarchical models. Breadcrumbs are missing.
