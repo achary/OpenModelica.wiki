@@ -4,7 +4,7 @@ Here is a list of various "weird" finding when inspecting main OMEdit menu:
 * Non-standard `Windows` (sub)menu location and content
 * "Fit to Diagram" action is an *editing* action that modifies the underling data of the document. It should be in "Edit" menu instead of the "View".
 * "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
-* "File" menu misses Close action.
+* "File" menu misses Close action. This action is available in the document headers (from their context menu).
 * "File" -> "New Composite Model" should be in the File->New submenu.
 * "File" -> "System libraries" and "File" -> "Manage libraries" fit better to the "Tools" menu.
 * "File" -> "Clear recent files" is too technical to be there at the top level. This action is anyway available as a button in the "Welcome" perspective (which is always available). So no need to bring this directly to the "File" menu.
