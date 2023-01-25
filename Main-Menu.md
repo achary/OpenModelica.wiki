@@ -5,7 +5,7 @@
 * "File" menu misses Close action.
 * "File" -> "New Composite Model" should be in the File->New submenu.
 * "File" -> "System libraries" and "File" -> "Manage libraries" fit better to the "Tools" menu.
-* "File" -> "Clear recent files" is too technical to be there at the top level.
+* "File" -> "Clear recent files" is too technical to be there at the top level. This action is anyway available as a button in the "Welcome" perspective (which is always available). So no need to bring this directly to the "File" menu.
 *  Unclear what "File" -> "Save Total" stands for.
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
 * Some actions (like for instance View->Window->Cascade windows) are active in the menu even when they cannot perform (e.g. no windows are opened in this case). Others seem to be grayed out when unavailable. Consistency is missing throughout the UI behaviour.
