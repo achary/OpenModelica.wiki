@@ -1,4 +1,4 @@
-Here is a list of various "weird" finding when inspecting main OMEdit menu.
+Here is a list of various "weird" finding when inspecting main OMEdit menu:
 
 * Not all actions available in the main menu. Some are available only in the toolbar, some only via context menus.
 * Non-standard `Windows` (sub)menu location and content
