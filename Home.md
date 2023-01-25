@@ -30,6 +30,11 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "Debug Configurations" window looks weird in an empty state.
 * Options window is too small and cannot be resized. It opens in a size that cannot fully display all options. So by default there are scrolls-bars within the right-hand-side section of the dialog. Very unergonomic.
 
+
+## Side Panels
+
+* "Library Browser" context menu (empty part of the tree) has actions New File and New Directory. Very confusing what these are for and how useful is a functionality that an OS/Filesystem native apps do much better. Suggestion - remove it.
+
 ## Main toolbar
 
 * "Bitmap" action has a weird icon as for an image.
@@ -44,12 +49,11 @@ I refer to child windows with models opened as "document" windows, to match the 
 * document properties listed in the header should go to status bar. It's for exactly this kind of informations.
 
 
-
 ## Questionable functionality
 
 * "Save As" impossible on read-only files. Why?
 
-### Working with hierarchical models
+### Navigation
 The action 
-![image](https://user-images.githubusercontent.com/1964880/214630828-d9efcbff-b003-4295-9e37-d12863e058c0.png) (does not have its name)
- is not that helpful in getting in/out when working with hierarchical models. Breadcrumbs are missing.
+![image](https://user-images.githubusercontent.com/1964880/214630828-d9efcbff-b003-4295-9e37-d12863e058c0.png) (does not have its name BTW)
+ is not that helpful in getting in/out when working with hierarchical models. Breadcrumbs bar would be better.
