@@ -12,20 +12,7 @@ These small edges contribute to:
 
 Here are the grouped list of the ideas/proposals to address by refactoring UI slightly.
 
-## Main menu
-
-* Not all actions available in the main menu
-* Non-standard `Windows` (sub)menu location and content
-* "Fit to Diagram" action is an *editing* action that modifies the data of the document. It should be in Edit menu instead of View.
-* "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
-* "File" menu misses Close action.
-* "File" -> "New Composite Model" should be in the File->New submenu.
-* "File" -> "System libraries" and "File" -> "Manage libraries" fit better to the "Tools" menu.
-* "File" -> "Clear recent files" is too technical to be there at the top level.
-*  Unclear what "File" -> "Save Total" stands for.
-* "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
-* Some actions (like for instance View->Window->Cascade windows) are active in the menu even when they cannot perform (e.g. no windows are opened in this case). Others seem to be grayed out when unavailable. Consistency is missing throughout the UI behaviour.
-
+* [Main Menu](main-menu.md)
 
 ## Dialog windows
 
