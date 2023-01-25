@@ -16,7 +16,7 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 
 * Not all actions available in the main menu
 * Non-standard `Windows` (sub)menu location and content
-* "Fit to Diagram" action is an editing action.
+* "Fit to Diagram" action is an *editing* action that modifies the data of the document. It should be in Edit menu instead of View.
 * "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
 * "File" menu misses Close action.
 * "File" -> "New Composite Model" should be in the File->New submenu.
