@@ -2,7 +2,7 @@ Here is a list of various "weird" finding when inspecting main OMEdit menu:
 
 * Not all actions available in the main menu. Some are available only in the toolbar, some only via context menus.
 * Non-standard `Windows` (sub)menu location and content
-* "Fit to Diagram" action is an *editing* action that modifies the data of the document. It should be in Edit menu instead of View.
+* "Fit to Diagram" action is an *editing* action that modifies the underling data of the document. It should be in Edit menu instead of View.
 * "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
 * "File" menu misses Close action.
 * "File" -> "New Composite Model" should be in the File->New submenu.
