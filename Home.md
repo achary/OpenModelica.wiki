@@ -1,0 +1,32 @@
+Welcome to the OpenModelica wiki!
+
+This wiki describes  UI improvements for `OMEdit` that I'm testing on `new-omedit-ui` branch.
+
+Having some past experience with developing desktop GUI apps with Qt, I've noticed OMEdit's UI being slightly less intuitive than in could be as well as having certain details not exactly following de-facto standards. These small edges contribute to:
+* longer learning time for the users to master the app
+* making visual appearance less pleasant
+* making practical working slightly less efficient
+
+Here are the groupped list of the ideas/proposals to address by refactoring UI slightly.
+
+## Main menu
+
+* Not all actions available in the main menu
+* Non-standard `Windows` (sub)menu location
+* "Fit to Diagram" action is an editing action.
+* File menu items have non-standard namings
+* "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
+
+## Dialog windows
+
+* "Sensitivity Optimisation" has non-standard, non-ergonomic dialog.
+* Many Dialog windows have large font header in the dialog.
+* "Debug Configurations" window looks weird in an empty state.
+
+## Main toolbar
+
+* "Bitmap" action has a weird icon as for an image.
+* Simulate with... actions can be grouped into a drop-down button.
+* "Check toolbar" and "Simulate toolbar" are too fine-grained as separate ones - they should be one.
+
+
