@@ -6,7 +6,7 @@ Having some past experience with developing desktop GUI apps with Qt, I've notic
 
 These small edges contribute to:
 
-* longer learning time for the users to explore the overall functionality and master the app
+* longer learning time for new users to explore the overall functionality and master the app
 * making visual appearance less pleasant, causing the OpenModelica look like a "poorer" option when compared to commercial solutions.
 * making working with the editor less efficient
 
