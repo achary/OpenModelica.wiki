@@ -30,6 +30,9 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "Debug Configurations" window looks weird in an empty state.
 * Options window is too small and cannot be resized. It opens in a size that cannot fully display all options. So by default there are scrolls-bars within the right-hand-side section of the dialog. Very unergonomic.
 
+## Package Management
+
+* Three separate actions from "File"->"Manage Libraries" should actually be collapsed down to a single action that opens A package manager dialog, with all the actions: update index, install library, upgrade library etc. A list of externally installed libs, vs uninstalled should be visible there. This would be more in line with a typical way of handling such a list (external libs/add-ons/plugins etc) across many different desktop apps.
 
 ## Side Panels
 
