@@ -1,5 +1,3 @@
-## Main menu
-
 * Not all actions available in the main menu
 * Non-standard `Windows` (sub)menu location and content
 * "Fit to Diagram" action is an *editing* action that modifies the data of the document. It should be in Edit menu instead of View.
