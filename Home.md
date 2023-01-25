@@ -21,6 +21,7 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "File" -> "Clear recent files" is too technical to be there at the top level.
 *  Unclear what "File" -> "Save Total" stands for.
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
+* Some actions (like for instance View->Window->Cascade windows) are active in the menu even when they cannot perform (e.g. no windows are opened in this case). Others seem to be grayed out when unavailable. Consistency is missing throughout the UI behaviour.
 
 ## Dialog windows
 
@@ -35,11 +36,20 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * Simulate with... actions can be grouped into a drop-down button.
 * "Check toolbar" and "Simulate toolbar" are too fine-grained as separate ones - they should be one.
 
-# Questionable functionality
+## Document windows
+
+I refer to child windows with models opened as "document" windows, to match the terminology Qt is using for MDI paradigm used in OMEdit.
+
+* They have strange header with three-view mode toolbar (custom look & feel) and info icon which duplicates the "View"->"Window"->"Documentation browser" action. Suggesting replacing with tabbed view like in excel (tabs on the bottom).
+* document properties listed in the header should go to status bar. It's for exactly this kind of informations.
+
+
+
+## Questionable functionality
 
 * "Save As" impossible on read-only files. Why?
 
-## Working with hierarchical models
+### Working with hierarchical models
 The action 
 ![image](https://user-images.githubusercontent.com/1964880/214630828-d9efcbff-b003-4295-9e37-d12863e058c0.png) (does not have its name)
  is not that helpful in getting in/out when working with hierarchical models. Breadcrumbs are missing.
