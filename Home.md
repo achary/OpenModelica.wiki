@@ -26,6 +26,7 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
 * Some actions (like for instance View->Window->Cascade windows) are active in the menu even when they cannot perform (e.g. no windows are opened in this case). Others seem to be grayed out when unavailable. Consistency is missing throughout the UI behaviour.
 
+
 ## Dialog windows
 
 * "Sensitivity Optimisation" has non-standard, non-ergonomic dialog.
@@ -71,6 +72,7 @@ I refer to child windows with models opened as "document" windows, to match the 
 
 * "Save As" impossible on read-only files. Why?
 * Ipossible to turn grid on/off on read-only models, like from the standard library examples. Why?
+* "File" -> "Open Directory" has an unclear purpose. I was able to open a directory with my *.mo models, but there were not visible. Other files were visible, but could not have been opened correctly, leading to a crash on an attempts. Why?
 
 ### Navigation
 The action 
