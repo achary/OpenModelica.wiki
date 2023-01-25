@@ -27,6 +27,7 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "Sensitivity Optimisation" has non-standard, non-ergonomic dialog.
 * Many Dialog windows have large font header in the dialog.
 * "Debug Configurations" window looks weird in an empty state.
+* Options window is too small and cannot be resized. It opens in a size that cannot fully display all options. So by default there are scrolls-bars within the right-hand-side section of the dialog. Very unergonomic.
 
 ## Main toolbar
 
