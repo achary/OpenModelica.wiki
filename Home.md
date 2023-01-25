@@ -17,6 +17,8 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
 * "File" menu misses Close action.
 * "File" -> "New Composite Model" should be in the File->New submenu.
+* "File" -> "System libraries" and "File" -> "Manage libraries" fit better to the "Tools" menu.
+* "File" -> "Clear recent files" is too technical to be there at the top level.
 *  Unclear what "File" -> "Save Total" stands for.
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
 
