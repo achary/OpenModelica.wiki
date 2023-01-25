@@ -65,6 +65,7 @@ I refer to child windows with models opened as "document" windows, to match the 
 ## Questionable functionality
 
 * "Save As" impossible on read-only files. Why?
+* Ipossible to turn grid on/off on read-only models, like from the standard library examples. Why?
 
 ### Navigation
 The action 
