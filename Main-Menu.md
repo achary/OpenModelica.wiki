@@ -1,3 +1,5 @@
+Here is a list of various "weird" finding when inspecting main OMEdit menu.
+
 * Not all actions available in the main menu. Some are available only in the toolbar, some only via context menus.
 * Non-standard `Windows` (sub)menu location and content
 * "Fit to Diagram" action is an *editing* action that modifies the data of the document. It should be in Edit menu instead of View.
