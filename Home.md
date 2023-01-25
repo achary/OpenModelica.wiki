@@ -12,7 +12,7 @@ These small edges contribute to:
 
 Here are the grouped list of the ideas/proposals to address by refactoring UI slightly.
 
-* [Main Menu](main-menu.md)
+* [Main Menu]
 
 ## Dialog windows
 
