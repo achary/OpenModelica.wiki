@@ -18,13 +18,9 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * [Main Toolbar](Main-Toolbar)
 * [Document Windows](Document-Windows)
 * [Package Management](Package-Management)
+* [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 
-
-## Keyboard navigation
-
-* Check Model, Simulation etc. are actions that are executed frequently. They deserve having a direct key shortcuts.
-* Most widgets in dialogs don't have their "accelerator" key assigned. Making navigation with keyboard harder than necessary for advanced users.
 
 ## Questionable functionality
 
