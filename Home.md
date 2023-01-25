@@ -7,15 +7,17 @@ Having some past experience with developing desktop GUI apps with Qt, I've notic
 * making visual appearance less pleasant
 * making practical working slightly less efficient
 
-Here are the groupped list of the ideas/proposals to address by refactoring UI slightly.
+Here are the grouped list of the ideas/proposals to address by refactoring UI slightly.
 
 ## Main menu
 
 * Not all actions available in the main menu
 * Non-standard `Windows` (sub)menu location
 * "Fit to Diagram" action is an editing action.
-* File menu items have non-standard namings
-* Unclear what "File" -> "Save Total" stands for.
+* "File" menu items have non-standard namings. They should be simple: New..., Open..., Save etc.
+* "File" menu misses Close action.
+* "File" -> "New Composite Model" should be in the File->New submenu.
+*  Unclear what "File" -> "Save Total" stands for.
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
 
 ## Dialog windows
