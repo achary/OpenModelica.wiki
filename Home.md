@@ -1,6 +1,6 @@
 Welcome to the OpenModelica wiki!
 
-This wiki describes  UI improvements for `OMEdit` that I'm testing on `new-omedit-ui` branch.
+This wiki describes  UI improvements for `OMEdit` that I'm testing on [`new-omedit-ui`](https://github.com/achary/OpenModelica/tree/new-omedit-ui) branch.
 
 Having some past experience with developing desktop GUI apps with Qt, I've noticed OMEdit's UI being slightly less intuitive than in could be as well as having certain details not exactly following de-facto standards.
 
