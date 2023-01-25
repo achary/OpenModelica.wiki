@@ -77,6 +77,7 @@ I refer to child windows with models opened as "document" windows, to match the 
 * "Save As" impossible on read-only files. Why?
 * Ipossible to turn grid on/off on read-only models, like from the standard library examples. Why?
 * "File" -> "Open Directory" has an unclear purpose. I was able to open a directory with my *.mo models, but there were not visible. Other files were visible, but could not have been opened correctly, leading to a crash on an attempts. Why?
+* The context menu in the Diagram View offers two actions for a selected model instance: Properties and Attributes. This split is very inconvenient way of editing all aspects of the instance. Is there a strong case for keeping this separation, rather than have a single dialog where both attributes and parameters are available (on separate table for instance)?
 
 ## Navigation
 The action 
