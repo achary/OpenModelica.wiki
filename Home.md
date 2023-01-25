@@ -2,10 +2,13 @@ Welcome to the OpenModelica wiki!
 
 This wiki describes  UI improvements for `OMEdit` that I'm testing on `new-omedit-ui` branch.
 
-Having some past experience with developing desktop GUI apps with Qt, I've noticed OMEdit's UI being slightly less intuitive than in could be as well as having certain details not exactly following de-facto standards. These small edges contribute to:
-* longer learning time for the users to master the app
-* making visual appearance less pleasant
-* making practical working slightly less efficient
+Having some past experience with developing desktop GUI apps with Qt, I've noticed OMEdit's UI being slightly less intuitive than in could be as well as having certain details not exactly following de-facto standards.
+
+These small edges contribute to:
+
+* longer learning time for the users to explore the overall functionality and master the app
+* making visual appearance less pleasant, causing the OpenModelica look like a "poorer" option when compared to commercial solutions.
+* making working with the editor less efficient
 
 Here are the grouped list of the ideas/proposals to address by refactoring UI slightly.
 
@@ -51,6 +54,10 @@ I refer to child windows with models opened as "document" windows, to match the 
 * They have strange header with three-view mode toolbar (custom look & feel) and info icon which duplicates the "View"->"Window"->"Documentation browser" action. Suggesting replacing with tabbed view like in excel (tabs on the bottom).
 * document properties listed in the header should go to status bar. It's for exactly this kind of informations.
 
+## Keyboard navigatin
+
+* Check Model, Simulation etc. are actions that are executed frequently. They deserve having a direct key shortcuts.
+* Most widgets in dialogs don't have their "accelerator" key assigned. Making navigation with keyboard harder than necessary for advanced users.
 
 ## Questionable functionality
 
@@ -65,5 +72,5 @@ The OMEdit lacks explicit Back/Forward navigation buttons that would allow to mo
 
 ![image](https://user-images.githubusercontent.com/1964880/214638765-d4358ba5-7959-4aed-a39d-07af937f9d52.png)
 
-It should be promoted to be a app-level navigation, rather than hidden just there.
+It should be promoted to be an app-level visible navigation actions, rather than hidden just there in the panel that may or may not be visible to the user.
 
