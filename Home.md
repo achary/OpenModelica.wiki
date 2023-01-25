@@ -33,13 +33,11 @@ Here are the grouped list of the ideas/proposals to address by refactoring UI sl
 * "Debug Configurations" window looks weird in an empty state.
 * Options window is too small and cannot be resized. It opens in a size that cannot fully display all options. So by default there are scrolls-bars within the right-hand-side section of the dialog. Very unergonomic.
 
-## Package Management
 
-* Three separate actions from "File"->"Manage Libraries" should actually be collapsed down to a single action that opens A package manager dialog, with all the actions: update index, install library, upgrade library etc. A list of externally installed libs, vs uninstalled should be visible there. This would be more in line with a typical way of handling such a list (external libs/add-ons/plugins etc) across many different desktop apps.
-
-## Side Panels
+## Context Menus
 
 * "Library Browser" context menu (empty part of the tree) has actions New File and New Directory. Very confusing what these are for and how useful is a functionality that an OS/Filesystem native apps do much better. Suggestion - remove it.
+* "Library Browser" as well as "Diagram View" context menus have option "Open Class". This is confusing because it looks like it applies to other types from Modelica, like Blocks, Types, Packages Icons etc. which are not strictly speaking "classes". Some other actions however, to same selected elements have naming "Check Model" or "Instantiate Model", also available for elements that are not of "Model" type. I guess they should be named simply "Open" or "Check" and that would remove the inconsistency.
 
 ## Main toolbar
 
@@ -54,7 +52,12 @@ I refer to child windows with models opened as "document" windows, to match the 
 * They have strange header with three-view mode toolbar (custom look & feel) and info icon which duplicates the "View"->"Window"->"Documentation browser" action. Suggesting replacing with tabbed view like in excel (tabs on the bottom).
 * document properties listed in the header should go to status bar. It's for exactly this kind of informations.
 
-## Keyboard navigatin
+
+## Package Management
+
+* Three separate actions from "File"->"Manage Libraries" should actually be collapsed down to a single action that opens A package manager dialog, with all the actions: update index, install library, upgrade library etc. A list of externally installed libs, vs uninstalled should be visible there. This would be more in line with a typical way of handling such a list (external libs/add-ons/plugins etc) across many different desktop apps.
+
+## Keyboard navigation
 
 * Check Model, Simulation etc. are actions that are executed frequently. They deserve having a direct key shortcuts.
 * Most widgets in dialogs don't have their "accelerator" key assigned. Making navigation with keyboard harder than necessary for advanced users.
