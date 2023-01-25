@@ -74,7 +74,7 @@ I refer to child windows with models opened as "document" windows, to match the 
 * Ipossible to turn grid on/off on read-only models, like from the standard library examples. Why?
 * "File" -> "Open Directory" has an unclear purpose. I was able to open a directory with my *.mo models, but there were not visible. Other files were visible, but could not have been opened correctly, leading to a crash on an attempts. Why?
 
-### Navigation
+## Navigation
 The action 
 ![image](https://user-images.githubusercontent.com/1964880/214630828-d9efcbff-b003-4295-9e37-d12863e058c0.png) (does not have its name BTW)
  is not that helpful in getting in/out when working with hierarchical models. Breadcrumbs bar would be better.
