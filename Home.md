@@ -15,6 +15,7 @@ Here are the groupped list of the ideas/proposals to address by refactoring UI s
 * Non-standard `Windows` (sub)menu location
 * "Fit to Diagram" action is an editing action.
 * File menu items have non-standard namings
+* Unclear what "File" -> "Save Total" stands for.
 * "Data Reconciliation" and "Sensitivity Optimisation" menus have a single items
 
 ## Dialog windows
@@ -29,4 +30,7 @@ Here are the groupped list of the ideas/proposals to address by refactoring UI s
 * Simulate with... actions can be grouped into a drop-down button.
 * "Check toolbar" and "Simulate toolbar" are too fine-grained as separate ones - they should be one.
 
+# Questionable functionality
+
+* "Save As" impossible on read-only files. Why?
 
