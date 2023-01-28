@@ -6,29 +6,36 @@ Having some past experience with developing desktop GUI apps with Qt, I've notic
 
 These small edges contribute to:
 
-* longer learning time for new users to explore the overall functionality and master the app
-* making visual appearance less pleasant, causing the OpenModelica look like a "poorer" option when compared to commercial solutions.
-* making working with the editor less efficient
+- longer learning time for new users to explore the overall functionality and master the app
+- making visual appearance less pleasant, causing the OpenModelica look like a "poorer" option when compared to commercial solutions.
+- making working with the editor less efficient
 
 Here are the grouped list of the ideas/proposals to address by refactoring UI slightly.
 
-* [Main Menu](Main-Menu)
-* [Dialog Windows](Dialog-Windows)
-* [Context Menus](Context-Menus)
-* [Main Toolbar](Main-Toolbar)
-* [Document Windows](Document-Windows)
-* [Package Management](Package-Management)
-* [Keyboard Shortcuts](Keyboard-Shortcuts)
-* [Navigation](Navigation)
+- [Main Menu](Main-Menu)
+- [Dialog Windows](Dialog-Windows)
+- [Context Menus](Context-Menus)
+- [Main Toolbar](Main-Toolbar)
+- [Document Windows](Document-Windows)
+- [Package Management](Package-Management)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Navigation](Navigation)
 
 
 ## Questionable functionality
 
-* "Save As" action is disabled for read-only files/model. Why?
-* Impossible to turn grid on/off on read-only models, like from the standard library examples. Why?
-* "File" -> "Open Directory" has an unclear purpose. I was able to open a directory with my *.mo models, but there were not visible. Other files were visible, but could not have been opened correctly, leading to a crash on an attempts. Why?
-* The context menu in the Diagram View offers two actions for a selected model instance: Properties and Attributes. This split is very inconvenient way of editing all aspects of the instance. Is there a strong case for keeping this separation, rather than have a single 
-dialog, where both (attributes and parameters) are available at one go (e.g. on separate tabs for instance)?
+- "Save As" action is disabled for read-only files/model. Why?
+- Impossible to turn grid on/off on read-only models, like from the standard
+  library examples. Why?
+- "File" -> "Open Directory" has an unclear purpose. I was able to open a
+  directory with my `*.mo` models, but there were not visible. Other files were
+  visible, but could not have been opened correctly, leading to a crash on an
+  attempts. Why?
+- The context menu in the Diagram View offers two actions for a selected model
+  instance: Properties and Attributes. This split is very inconvenient way of
+  editing all aspects of the instance. Is there a strong case for keeping this
+  separation, rather than have a single dialog, where both (attributes and
+  parameters) are available at one go (e.g. on separate tabs for instance)?
 
 ## Where are *.ui files?
 
@@ -39,8 +46,8 @@ First question that comes to mind is why the UI coding process is not leveraged 
 
 ## Diagram View improvements
 
-* It's quite hard to pin-point the connectors precisely with mouse. A snap-to-connector feature would be helpful.
-* It's quite hard to zoom to a vicinity of a small connector. Zooming with mouse scroll does not keep the zooming center point where the mouse cursor is, causing the point of interest escaping the cursor and leading to frustrating need of re-adjusting the view.
-* When moving components (model instances) around the Diagram View, as well as when routing connections, a snap-in guides for sibling components should appear to enhance the overall layout consistency. This is inspired by editors like [Lucid](https://www.lucidchart.com/) or [Diagrams.net](https://app.diagrams.net/) as well as some CAD/drawing programs.
+- It's quite hard to pin-point the connectors precisely with mouse. A snap-to-connector feature would be helpful.
+- It's quite hard to zoom to a vicinity of a small connector. Zooming with mouse scroll does not keep the zooming center point where the mouse cursor is, causing the point of interest escaping the cursor and leading to frustrating need of re-adjusting the view.
+- When moving components (model instances) around the Diagram View, as well as when routing connections, a snap-in guides for sibling components should appear to enhance the overall layout consistency. This is inspired by editors like [Lucid](https://www.lucidchart.com/) or [Diagrams.net](https://app.diagrams.net/) as well as some CAD/drawing programs.
 
 
