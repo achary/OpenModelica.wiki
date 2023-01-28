@@ -23,4 +23,11 @@ Here is a list of various "weird" finding when inspecting main OMEdit menu:
   in the menu even when they cannot perform (e.g. no windows are opened in this
   case). Others seem to be grayed out when unavailable. Consistency is missing
   throughout the UI - it's look & feel and its behaviour.
+- "File" -> "Open Directory" has an unclear purpose. I was able to open a
+  directory with my `*.mo` models, but there were not visible. Other files were
+  visible, but could not have been opened correctly, leading to a crash on an
+  attempts. Why?
+- "Save As" action is disabled for read-only files/model. Why?
+- Impossible to turn grid on/off on read-only models, like from the standard
+  library examples. Why?
 

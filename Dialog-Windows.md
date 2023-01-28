@@ -11,3 +11,8 @@
   `File->Export->Figaro` has button titled "Export Figaro" instead of "OK" which
   would play exactly the same function, but would have the advantage of being
   consistent with the rest of modal dialog windows.
+- The context menu in the Diagram View offers two actions for a selected model
+  instance: Properties and Attributes. This split is very inconvenient way of
+  editing all aspects of the instance. Is there a strong case for keeping this
+  separation, rather than have a single dialog, where both (attributes and
+  parameters) are available at one go (e.g. on separate tabs for instance)?
